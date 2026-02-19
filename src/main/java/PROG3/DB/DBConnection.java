@@ -10,9 +10,9 @@ public class DBConnection {
 
     private static final Dotenv dotenv = Dotenv.load();
 
-    private static final String JDBC_URL = dotenv.get("JDBC_URL");
-    private static final String USERNAME = dotenv.get("USER");
-    private static final String PASSWORD = dotenv.get("PASSWORD");
+    private static final String JDBC_URL = dotenv.get("DB_URL");
+    private static final String USERNAME = dotenv.get("DB_USERNAME");
+    private static final String PASSWORD = dotenv.get("DB_PASSWORD");
 
     public Connection getDBConnection() throws SQLException {
 

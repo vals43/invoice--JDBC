@@ -1,0 +1,20 @@
+CREATE USER invoice_user WITH PASSWORD '123456';
+
+CREATE DATABASE invoice_db
+OWNER invoice_user;
+\c invoice_db
+GRANT ALL PRIVILEGES ON DATABASE invoice_db TO invoice_user
+
+GRANT ALL ON SCHEMA public TO invoice_user;
+
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO invoice_user;
+
+GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO invoice_user;
+
+ALTER DEFAULT PRIVILEGES IN SCHEMA public
+
+GRANT ALL ON TABLES TO invoice_user;
+
+ALTER DEFAULT PRIVILEGES IN SCHEMA public
+
+GRANT ALL ON SEQUENCES TO invoice_user;
